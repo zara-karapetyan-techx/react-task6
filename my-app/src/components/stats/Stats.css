@@ -1,0 +1,20 @@
+.stats {
+  color: #6b7280;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, max-content);
+  margin-top: 14px;
+}
+
+.stat {
+  display: flex;
+  gap: 6px;
+}
+
+.stat-label {
+  font-weight: 600;
+}
+
+.stat-value {
+  margin: 0;
+}

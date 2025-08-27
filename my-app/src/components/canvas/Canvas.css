@@ -1,0 +1,12 @@
+.panel {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  margin: 32px auto;
+  max-width: 960px;
+  padding: 20px 24px;
+}
+
+.title {
+  margin: 0 0 8px;
+}
