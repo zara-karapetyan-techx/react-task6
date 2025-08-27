@@ -1,0 +1,10 @@
+.controls {
+  display: flex;
+  gap: 12px;
+  margin: 8px 0 16px;
+}
+
+.controls > button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

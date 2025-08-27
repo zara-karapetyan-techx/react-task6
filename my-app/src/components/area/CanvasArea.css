@@ -1,0 +1,10 @@
+.canvas {
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 2px dashed #e5e7eb;
+  height: 500px;
+  outline: none;
+  position: relative;
+  user-select: none;
+  width: 100%;
+}
